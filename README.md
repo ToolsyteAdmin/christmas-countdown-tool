@@ -8,7 +8,7 @@ A fast, responsive, and SEO-friendly Christmas Countdown Timer by **Toolsyte**.
 
 ## 📸 Preview
 
-![Christmas Countdown Timer](assets/images/christmas-countdown-preview.webp)
+![Christmas Countdown Timer](christmas-countdown-preview.webp)
 
 ---
 
